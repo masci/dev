@@ -5,6 +5,8 @@ tags: ["python", "github"]
 slug: "python-tooling-at-scale"
 ---
 
+_Original illustration by LlamaIndex_
+
 **This blog post was hosted in the LlamaIndex Blog, you can
 [read it here](https://www.llamaindex.ai/blog/python-tooling-at-scale-llamaindex-s-monorepo-overhaul).**
 
