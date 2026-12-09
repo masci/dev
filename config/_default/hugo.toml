@@ -1,6 +1,6 @@
 baseurl = "https://dev.pippi.im/"
-languageCode = "en-us"
-title = "/dev/ by Massimiliano Pippi"
+locale = "en-us"
+title = "/dev/"
 pygmentsstyle = "manni"
 mainSections = ["writing"]
 enableGitInfo = true

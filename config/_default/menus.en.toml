@@ -19,6 +19,6 @@ pageRef = "talk"
 weight = 40
 
 [[main]]
-name = "cv"
+name = "Resume"
 pageRef = "resume"
 weight = 50
