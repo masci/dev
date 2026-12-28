@@ -13,7 +13,7 @@ bio = "A little bit about me"
 links = [
     { github = "https://github.com/masci" },
     { bluesky = "https://bsky.app/profile/massi.pippi.im" },
-    { linkedin = "http://www.linkedin.com/in/masci"}
+    { linkedin = "https://www.linkedin.com/in/masci"}
 ]
 
 # Syntax highlight
