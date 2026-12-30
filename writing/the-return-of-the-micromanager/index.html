@@ -1,0 +1,647 @@
+
+
+
+
+
+
+<!doctype html>
+<html
+  lang="en-us"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="light"
+  data-auto-appearance="true"
+><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  
+  <title>The Return of the Micromanager &middot; /dev/</title>
+    <meta name="title" content="The Return of the Micromanager &middot; /dev/" />
+  
+  
+  
+  
+  
+  <script
+    type="text/javascript"
+    src="https://dev.pippi.im/js/appearance.min.8a082f81b27f3cb2ee528df0b0bdc39787034cf2cc34d4669fbc9977c929023c.js"
+    integrity="sha256-iggvgbJ/PLLuUo3wsL3Dl4cDTPLMNNRmn7yZd8kpAjw="
+  ></script>
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="https://dev.pippi.im/css/main.bundle.min.0008ee5f7c116b6c41b357073ee3fd2edef174a3d0d118d1ace2a05d3e3ac78f.css"
+    integrity="sha256-AAjuX3wRa2xBs1cHPuP9Lt7xdKPQ0RjRrOKgXT46x48="
+  />
+  
+  
+  
+  
+  
+  
+  
+  <meta
+    name="description"
+    content="
+      
+        Photo by Igor Omilaev on Unsplash
+There were several times in software engineering when we all agreed, as a whole industry, that micromanagement was not ok. It still happened, but at least we knew that our managers feared that kind of feedback in particular, and we also knew that bringing it up in a skip-level 1:1 meeting had consequences. Unfortunately, that taboo is fading away under the cover of &ldquo;AI-enablement&rdquo; and &ldquo;automated workflows&rdquo;. Let&rsquo;s see how.
+      
+    "
+  />
+  
+  
+  
+  
+    <link rel="canonical" href="https://dev.pippi.im/writing/the-return-of-the-micromanager/" />
+  
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  
+  
+  
+  
+  
+  
+  
+  
+  <meta property="og:url" content="https://dev.pippi.im/writing/the-return-of-the-micromanager/">
+	<meta property="og:site_name" content="/dev/">
+	<meta property="og:title" content="The Return of the Micromanager">
+	<meta property="og:description" content="Photo by Igor Omilaev on Unsplash
+There were several times in software engineering when we all agreed, as a whole industry, that micromanagement was not ok. It still happened, but at least we knew that our managers feared that kind of feedback in particular, and we also knew that bringing it up in a skip-level 1:1 meeting had consequences. Unfortunately, that taboo is fading away under the cover of “AI-enablement” and “automated workflows”. Let’s see how.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="writing">
+		<meta property="article:published_time" content="2026-12-29T12:59:17+01:00">
+		<meta property="article:modified_time" content="2026-12-30T15:54:32+01:00">
+		<meta property="article:tag" content="Management">
+		<meta property="article:tag" content="Ai">
+		<meta property="og:image" content="https://dev.pippi.im/writing/the-return-of-the-micromanager/feature.jpg">
+
+  
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://dev.pippi.im/writing/the-return-of-the-micromanager/feature.jpg">
+	<meta name="twitter:title" content="The Return of the Micromanager">
+	<meta name="twitter:description" content="Photo by Igor Omilaev on Unsplash
+There were several times in software engineering when we all agreed, as a whole industry, that micromanagement was not ok. It still happened, but at least we knew that our managers feared that kind of feedback in particular, and we also knew that bringing it up in a skip-level 1:1 meeting had consequences. Unfortunately, that taboo is fading away under the cover of “AI-enablement” and “automated workflows”. Let’s see how.">
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "Writings",
+    "name": "The Return of the Micromanager",
+    "headline": "The Return of the Micromanager",
+    
+    "abstract": "\u003cp\u003e\u003cem\u003ePhoto by Igor Omilaev on \u003ca href=\u0022https:\/\/unsplash.com\/it\/foto\/una-stanza-piena-di-scrivanie-e-computer-_VOotpSw5nc\u0022 target=\u0022_blank\u0022 rel=\u0022noreferrer\u0022\u003eUnsplash\u003c\/a\u003e\u003c\/em\u003e\u003c\/p\u003e\n\u003cp\u003eThere were several times in software engineering when we all agreed, as a whole industry, that micromanagement was not ok. It still happened, but at least we knew that our managers feared that kind of feedback in particular, and we also knew that bringing it up in a skip-level 1:1 meeting had consequences. Unfortunately, that taboo is fading away under the cover of \u0026ldquo;AI-enablement\u0026rdquo; and \u0026ldquo;automated workflows\u0026rdquo;. Let\u0026rsquo;s see how.\u003c\/p\u003e",
+    "inLanguage": "en-us",
+    "url" : "https:\/\/dev.pippi.im\/writing\/the-return-of-the-micromanager\/",
+    "author" : {
+      "@type": "Person",
+      "name": "Massimiliano Pippi"
+    },
+    "copyrightYear": "2026",
+    "dateCreated": "2026-12-29T12:59:17\u002b01:00",
+    "datePublished": "2026-12-29T12:59:17\u002b01:00",
+    
+    "dateModified": "2026-12-30T15:54:32\u002b01:00",
+    
+    "keywords": ["management","ai"],
+    
+    "mainEntityOfPage": "true",
+    "wordCount": "1109"
+  }
+  </script>
+    
+    <script type="application/ld+json">
+    {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+     {
+       "@type": "ListItem",
+       "item": "https://dev.pippi.im/",
+       "name": "Dev",
+       "position": 1
+     },
+     {
+       "@type": "ListItem",
+       "item": "https://dev.pippi.im/writing/",
+       "name": "Writings",
+       "position": 2
+     },
+     {
+       "@type": "ListItem",
+       "name": "The Return of the Micromanager",
+       "position": 3
+     }
+   ]
+ }
+  </script>
+
+  
+  
+    <meta name="author" content="Massimiliano Pippi" />
+  
+  
+    
+      <link href="https://github.com/masci" rel="me" />
+    
+      <link href="https://bsky.app/profile/massi.pippi.im" rel="me" />
+    
+      <link href="https://www.linkedin.com/in/masci" rel="me" />
+    
+  
+  
+  
+
+
+
+
+
+
+
+  
+  <script
+    data-goatcounter="https://massi.goatcounter.com/count"
+    async
+    src="//gc.zgo.at/count.js"
+></script>
+
+  
+  
+</head>
+<body
+    class="m-auto flex h-screen max-w-7xl flex-col bg-neutral px-6 text-lg leading-7 text-neutral-900 dark:bg-neutral-800 dark:text-neutral sm:px-14 md:px-24 lg:px-32"
+  >
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="-translate-y-8 rounded-b-lg bg-primary-200 px-3 py-1 text-sm focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content"
+        ><span class="pe-2 font-bold text-primary-600 dark:text-primary-400">&darr;</span
+        >Skip to main content</a
+      >
+    </div>
+    
+    
+      <header class="py-6 font-semibold text-neutral-900 dark:text-neutral sm:py-10 print:hidden">
+  <nav class="flex items-start justify-between sm:items-center">
+    
+    <div class="flex flex-row items-center">
+      
+  <a
+    class="decoration-primary-500 hover:underline hover:decoration-2 hover:underline-offset-2"
+    rel="me"
+    href="/"
+    >/dev/</a
+  >
+
+    </div>
+    
+    
+      <ul class="flex list-none flex-col text-end sm:flex-row">
+        
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/writing/"
+                  title="Writings"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Writing</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/book/"
+                  title="Book reviews and notes"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Reading</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/talk/"
+                  title="Talks"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Talking</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/now/"
+                  title="What I&#39;m doing Now"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Now</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/resume/"
+                  title="Massimiliano Pippi"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Resume</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/aipolicy/"
+                  title="AI Policy"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >AI policy</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+          
+        
+      </ul>
+    
+  </nav>
+</header>
+
+    
+    <div class="relative flex grow flex-col">
+      <main id="main-content" class="grow">
+        
+  <article>
+    <header class="max-w-prose">
+      
+      <h1 class="mb-8 mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        The Return of the Micromanager
+      </h1>
+      
+        <div class="mb-10 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+          
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+    
+  
+
+  
+
+  
+
+  
+    
+  
+
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2026-12-29 12:59:17 &#43;0100 &#43;0100">29 December 2026</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">6 mins</span>
+    
+
+    
+    
+  </div>
+
+  
+  
+
+
+        </div>
+      
+      
+        <div class="prose">
+          
+          
+          
+          
+
+
+
+
+
+
+
+
+  
+    <picture
+      class="mb-6 rounded-md"
+      
+    >
+      
+      
+      
+      
+        <source
+          
+            srcset="https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_35310fbd49616198.webp 330w,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_a063ef0b1313c38b.webp 660w
+            
+              
+                ,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_b564972d0f0699fb.webp 917w
+              
+            
+            
+              
+                ,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_b564972d0f0699fb.webp 917w
+              
+            "
+          
+          sizes="100vw"
+          type="image/webp"
+        />
+      
+      <img
+        width="917"
+        height="562"
+        class="mb-6 rounded-md"
+        
+        
+        
+          src="https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_919e1b918b5fe5e4.jpg" srcset="https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_b1a06c09b24f40b1.jpg 330w,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature_hu_919e1b918b5fe5e4.jpg 660w
+          
+            ,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature.jpg 917w
+          
+          
+            ,https://dev.pippi.im/writing/the-return-of-the-micromanager/feature.jpg 917w
+          "
+          sizes="100vw"
+        
+      />
+    </picture>
+  
+
+
+          
+        </div>
+      
+    </header>
+    <section class="prose mt-0 flex max-w-full flex-col dark:prose-invert lg:flex-row">
+      
+      <div class="min-h-0 min-w-0 max-w-prose grow">
+        <p><em>Photo by Igor Omilaev on <a href="https://unsplash.com/it/foto/una-stanza-piena-di-scrivanie-e-computer-_VOotpSw5nc" target="_blank" rel="noreferrer">Unsplash</a></em></p>
+<p>There were several times in software engineering when we all agreed, as a whole industry, that micromanagement was not ok. It still happened, but at least we knew that our managers feared that kind of feedback in particular, and we also knew that bringing it up in a skip-level 1:1 meeting had consequences. Unfortunately, that taboo is fading away under the cover of &ldquo;AI-enablement&rdquo; and &ldquo;automated workflows&rdquo;. Let&rsquo;s see how.</p>
+
+
+
+
+
+
+
+
+<h2 id="what-is-micromanagement">What is micromanagement
+</h2>
+<p>We developers use the term &ldquo;micromanagement&rdquo; with different meanings and many nuances, but it usually refers to the expectation of our direct managers to know exactly what we do and when, and ultimately have a say about it.</p>
+<p>This behavior often originates from good intentions. If we want to succeed as an organization (and we like our payslips, don&rsquo;t we?) we need to track performance so we can surface problems, adapt and optimize whenever possible. This requires measuring and controlling the work environment, which is not something inherently bad. For example, there are practices that should not be considered micromanagement, at least up to a reasonable degree:</p>
+<ul>
+<li>using numbers and metrics to measure results</li>
+<li>planning work with a high level of detail</li>
+<li>closely following engineers for coaching purposes</li>
+</ul>
+<p>However, good intentions are often lost at the implementation level. Watch for the red flags:</p>
+<ul>
+<li>flipping through calendars, commits, or tickets without shared context to question who we meet and why</li>
+<li>creating internal deadlines that only exist to force compliance, not to protect a real commitment</li>
+<li>demanding granular proof of what we do, hiding the criteria used to judge it</li>
+</ul>
+<p>Engineers reporting to micromanagers either leave or go quiet. Those who leave are replaced by people more likely to put up with it. Either way, engineering quality goes down.</p>
+
+
+
+
+
+
+
+
+<h2 id="context-not-control">Context, not control
+</h2>
+<p>Over the years, the software engineering industry pushed back on micromanagement practices multiple times. As more and more teams adopted Agile methodologies and DevOps practices, with some high-trust organizations listing them in their playbooks (Netflix’s “Context, not control” being a good example), the ideal of management shifted a bit.</p>
+<p>Small, self-organized teams operating with a high degree of autonomy created a work environment where it was hard to implement total control. On top of that, a certain leadership culture started developing to better support individuals in those environments, promoting delegation, psychological safety and personal agency.</p>
+<p>Plenty of organizations didn&rsquo;t follow the trend, still relying on rigid structures, return-to-office policies and a top-down approach. But at that point micromanagement looked old-school and it became hard to scale it quietly. Micromanagers were still there, but their ability to monitor and control was considerably reduced.</p>
+
+
+
+
+
+
+
+
+<h2 id="turns-out-its-not-just-for-coding">Turns out it&rsquo;s not just for coding
+</h2>
+<p>At the end of 2025, generative AI was already part of the manager&rsquo;s toolkit. ChatGPT, Claude and Gemini were already good at writing &ldquo;bureaucratese&rdquo; and were extensively used to summarize and generate large portions of text, like internal memos, roadmaps, performance reviews. That didn&rsquo;t fundamentally change the way managers were &ldquo;managing&rdquo;; it was more about making mundane routines less painful. But then two things happened: companies started pushing aggressively for AI adoption, and tools like Claude Code became good at much more than generating code.</p>
+<p>All of a sudden, employees weren&rsquo;t just allowed to burn through their massive token allowance. They were strongly encouraged (if you know what I mean) to burn through it in order to multiply their throughput. Managers got their own &ldquo;10x&rdquo; expectation, challenged to carry 12 reports or more under the assumption AI would make it easy.</p>
+<p>Many engineering leads put together AI workflows in good faith, but the difference between a diagnostic tool shared with the team and a unilateral surveillance system started to blur. Once you wire up automated summaries across calendar events, commits, messages, and tickets, monitoring doesn&rsquo;t require deliberate effort anymore.</p>
+<p>Those signals are neutral in isolation, and healthy teams can agree on using them to improve certain aspects of their work. But using them at scale with little scrutiny and near-zero effort becomes problematic. For example, consider evaluating a low-performing engineer. Manually going through six months of their contributions is a process that takes time and requires strong focus; there are plenty of opportunities to think about the broader picture, responsibilities outside of the team, even our own biases. Making it a one-click task and looking only at the output feels like a huge shortcut around judgment.</p>
+
+
+
+
+
+
+
+
+<h2 id="a-gloomy-future">A gloomy future
+</h2>
+<p>Thanks to the reckless push to AI from clueless executives, the second half of 2026 has witnessed the slow normalization of controlling and monitoring practices that a year ago required formal decisions to roll out. Employee monitoring isn’t new, but these days a personal bot can join a meeting or Slack channel in one click. Procurement usually covers the tool, not how it&rsquo;s used. It takes one senior person to join one Zoom call with a transcriber plugin to make it normal. The next meeting, you see three people transcribing what we say. Eventually, we see the damn plugin showing up in 1:1s. No clear answer on who owns the transcript, how long it lives, how it&rsquo;s used.</p>
+<p>One natural reaction to this, something I&rsquo;ve personally observed, is self-censorship. When people see a meeting is being recorded and indexed by individuals&rsquo; own bots (rather than through a governed company tool that can be at least held accountable), candor is lost. Ideas stay unsaid, disagreements move off-channel to WhatsApp, and engineers start performing &ldquo;alignment&rdquo;.</p>
+<p>From there, the failure modes multiply. Without hard guardrails (something like consent before recording, clear rules for ownership and retention, and an audit trail of human verification for AI-generated performance reviews), it&rsquo;s easy to imagine worst-case scenarios: an agent pulling an out-of-context quote from a transcript eight months later, word counts treated as a proxy metric for engagement, some workflow running sentiment analysis on Slack messages. Those systems don&rsquo;t even need to be in place for the <a href="https://en.wikipedia.org/wiki/Panopticon" target="_blank" rel="noreferrer">Panopticon</a> effect to kick in: uncertainty alone changes how we speak and what we say. We&rsquo;re drifting into decentralized workplace surveillance, and the irony is this wasn&rsquo;t even the plan. It just happened because enterprises stopped training their managers and gave them an AI mandate instead.</p>
+<p>I strongly believe the organizations with the lowest turnover and the best outcomes are not those who adopted AI more, or faster. Those are the organizations that guard their culture jealously and repeatedly question the use of these new tools. But we can&rsquo;t rely on culture and good intentions alone. In the long run, we need to talk about what&rsquo;s acceptable, clearly state what&rsquo;s not, write it down and mean it. Let&rsquo;s make micromanagement embarrassing again.</p>
+
+      </div>
+    </section>
+    <footer class="max-w-prose pt-8 print:hidden">
+      
+
+      
+
+      
+  
+    
+    
+    
+    <div class="pt-8">
+      <hr class="border-dotted border-neutral-300 dark:border-neutral-600" />
+      <div class="flex justify-between pt-3">
+        <span>
+          
+            <a class="group flex" href="https://dev.pippi.im/writing/the-coding-interview-in-2025/">
+              <span
+                class="me-2 text-neutral-700 transition-transform group-hover:-translate-x-[2px] group-hover:text-primary-600 dark:text-neutral dark:group-hover:text-primary-400"
+                ><span class="ltr:inline rtl:hidden">&larr;</span
+                ><span class="ltr:hidden rtl:inline">&rarr;</span></span
+              >
+              <span class="flex flex-col">
+                <span
+                  class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
+                  >The coding interview in 2025</span
+                >
+                <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2025-09-05 08:31:38 &#43;0200 &#43;0200">5 September 2025</time>
+                  
+                </span>
+              </span>
+            </a>
+          
+        </span>
+        <span>
+          
+        </span>
+      </div>
+    </div>
+  
+
+
+      
+    </footer>
+  </article>
+
+      </main>
+      
+        <div
+          class="pointer-events-none absolute bottom-0 end-0 top-[100vh] w-12"
+          id="to-top"
+          hidden="true"
+        >
+          <a
+            href="#the-top"
+            class="pointer-events-auto sticky top-[calc(100vh-5.5rem)] flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 backdrop-blur hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+            aria-label="Scroll to top"
+            title="Scroll to top"
+          >
+            &uarr;
+          </a>
+        </div>
+      <footer class="py-10 print:hidden">
+  
+  
+  <div class="flex items-center justify-between">
+    <div>
+      
+      
+        <p class="text-sm text-neutral-500 dark:text-neutral-400">
+            &copy;
+            2026
+            Massimiliano Pippi
+        </p>
+      
+      
+      
+        <p class="text-xs text-neutral-500 dark:text-neutral-400">
+          
+          
+          Powered by <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+            href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a> &amp; <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500" href="https://github.com/jpanther/congo" target="_blank" rel="noopener noreferrer">Congo</a>
+        </p>
+      
+    </div>
+    <div class="flex flex-row items-center">
+      
+      
+      
+      
+        <div
+          class="me-14 cursor-pointer text-sm text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+        >
+          <button id="appearance-switcher-0" type="button" aria-label="appearance switcher">
+            <div
+              class="flex h-12 w-12 items-center justify-center dark:hidden"
+              title="Switch to dark appearance"
+            >
+              <span class="icon relative inline-block px-1 align-text-bottom"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+            </div>
+            <div
+              class="hidden h-12 w-12 items-center justify-center dark:flex"
+              title="Switch to light appearance"
+            >
+              <span class="icon relative inline-block px-1 align-text-bottom"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+            </div>
+          </button>
+        </div>
+      
+    </div>
+  </div>
+  
+  
+</footer>
+
+    </div>
+  </body>
+</html>
